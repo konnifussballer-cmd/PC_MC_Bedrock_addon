@@ -10,3 +10,4 @@ and Chrome can you use
 !CHROME IS NOT TIED TOGETHER WITH THE INTERNET YOU ONLY CANN SEE THINGS THAT THERE ARE BUILT IN!
 !WHEN YOU PLACE TO MANY SCREENS THEN IT STARTS TO LAG!
 When you place screens together they will become one screen !LAG!
+Have fun!
