@@ -8,3 +8,5 @@ or in the Farm/Building app where you can see directions for farms/buildings
 you also can see your Profil 
 and Chrome can you use 
 !CHROME IS NOT TIED TOGETHER WITH THE INTERNET YOU ONLY CANN SEE THINGS THAT THERE ARE BUILT IN!
+!WHEN YOU PLACE TO MANY SCREENS THEN IT STARTS TO LAG!
+When you place screens together they will become one screen !LAG!
